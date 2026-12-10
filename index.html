@@ -60,7 +60,7 @@ footer{text-align:center;color:#707887;font-size:11px;margin-top:24px;line-heigh
       <div class="fwrow"><span>Host status</span><strong style="color:var(--green)">ONLINE</strong></div>
       <div class="status"><span class="dot"></span> Demo environment ready</div>
       <button class="btn" id="start">START DEMO</button>
-      <button class="btn secondary" id="reset">RESET SIMULATION</button>
+      <button class="btn secondary" id="reset">RESET DEMO</button>
       <div style="margin-top:22px">
         <div class="fwrow"><span id="task">Waiting for start command</span><strong id="percent">0%</strong></div>
         <div class="progress-wrap"><div class="progress" id="bar"></div></div>
@@ -90,10 +90,10 @@ const start=document.getElementById('start'),reset=document.getElementById('rese
 let running=false,timer=null;
 const messages=[
  ['Initializing VYPER host environment...', 'Host interface initialized.'],
- ['Checking browser compatibility...', 'WebKit stage simulation loaded.'],
- ['Preparing kernel stage demonstration...', 'Kernel stage simulation complete.'],
- ['Downloading goldhen_payload.bin (simulated)...', 'Demo payload transfer complete.'],
- ['Verifying demo package...', 'VYPER HEN simulation finished.']
+ ['Checking browser compatibility...', 'WebKit stage demo loaded.'],
+ ['Preparing kernel stage demonstration...', 'Kernel stage demo complete.'],
+ ['Downloading goldhen_payload.bin (demo)...', 'Demo payload transfer complete.'],
+ ['Verifying demo package...', 'VYPER HEN demo finished.']
 ];
 function log(msg,cls=''){const d=document.createElement('div');if(cls)d.className=cls;d.textContent='['+new Date().toLocaleTimeString()+'] '+msg;terminal.appendChild(d);terminal.scrollTop=terminal.scrollHeight;}
 function markStage(i){document.querySelectorAll('.stage').forEach((el,n)=>{el.classList.toggle('done',n<=i);el.querySelector('.stage-state').textContent=n<i?'COMPLETE':n===i?'RUNNING':'WAITING';});}
