@@ -2,105 +2,61 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>VYPER HEN 14.04 — Demo Host</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080b12">
+<title>VYPER HEN — PS4 14.04</title>
 <style>
-:root{--red:#ff3048;--bg:#08090d;--panel:#11141b;--muted:#9299a8;--line:#262b36;--green:#54e39a}
-*{box-sizing:border-box}
-body{margin:0;background:radial-gradient(ellipse at 50% -20%,#3b101b 0,transparent 48%),var(--bg);color:#f4f5f8;font-family:Inter,Arial,sans-serif;min-height:100vh}
-header{height:68px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 max(5%,calc((100% - 1100px)/2));background:#090a0fdd;position:sticky;top:0;backdrop-filter:blur(12px);z-index:2}
-.brand{font-weight:900;letter-spacing:2px;font-size:20px}.brand span{color:var(--red)}
-.pill{font-size:11px;color:#ff9aa6;border:1px solid #6c2632;background:#2a1118;padding:7px 10px;border-radius:30px;letter-spacing:1px}
-main{max-width:980px;margin:42px auto;padding:0 18px 50px}
-.hero{text-align:center;margin-bottom:28px}
-.eyebrow{color:var(--red);font-size:11px;letter-spacing:3px;font-weight:800}
-h1{font-size:clamp(32px,6vw,54px);margin:12px 0 8px;letter-spacing:-1.5px}
-h1 b{color:var(--red)}
-.sub{color:var(--muted);font-size:14px;line-height:1.6}
-.notice{display:inline-block;margin-top:14px;padding:7px 11px;border:1px solid #765d24;background:#211b0e;color:#f3d58b;border-radius:7px;font-size:11px;font-weight:700;letter-spacing:.8px}
-.grid{display:grid;grid-template-columns:1.1fr .9fr;gap:16px}
-.card{background:linear-gradient(145deg,#151923,#0e1118);border:1px solid var(--line);border-radius:15px;padding:22px;box-shadow:0 18px 50px #0005}
-.card h2{font-size:14px;margin:0 0 18px;letter-spacing:1px;text-transform:uppercase}
-.fwrow{display:flex;align-items:center;justify-content:space-between;margin-bottom:9px;color:var(--muted);font-size:12px}
-select{background:#090c12;color:#fff;border:1px solid #343b49;padding:10px 12px;border-radius:8px;font-size:13px}
-.status{display:flex;align-items:center;gap:9px;color:var(--green);font-size:12px;margin:17px 0}
-.dot{width:7px;height:7px;background:var(--green);border-radius:50%;box-shadow:0 0 10px var(--green)}
-.btn{width:100%;border:0;border-radius:9px;padding:14px 16px;font-weight:900;letter-spacing:1px;cursor:pointer;background:linear-gradient(90deg,#e51f3c,#ff465a);color:white;box-shadow:0 8px 25px #f3294430}
-.btn:disabled{opacity:.55;cursor:not-allowed}
-.secondary{background:#1b202b;border:1px solid #343b49;box-shadow:none;margin-top:10px}
-.progress-wrap{height:9px;background:#080a0f;border:1px solid #292f3a;border-radius:20px;overflow:hidden;margin:13px 0 8px}
-.progress{height:100%;width:0;background:linear-gradient(90deg,#df1f3d,#ff6878);transition:width .25s;border-radius:20px}
-.progress-meta{display:flex;justify-content:space-between;color:var(--muted);font-size:11px}
-.stage{display:flex;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid #242a34}
-.stage:last-child{border:0}
-.stage-icon{width:31px;height:31px;border-radius:8px;background:#21151b;color:#ff6578;display:grid;place-items:center;font-size:14px}
-.stage-name{font-size:12px;font-weight:700}.stage-detail{font-size:10px;color:var(--muted);margin-top:4px}
-.stage-state{margin-left:auto;font-size:10px;color:#737b89}
-.stage.done .stage-icon{background:#10251c;color:var(--green)}.stage.done .stage-state{color:var(--green)}
-.terminal{margin-top:16px;background:#05070a;border:1px solid #252b35;border-radius:12px;padding:14px;height:180px;overflow:auto;font:11px/1.7 Consolas,monospace;color:#9da8b7}
-.terminal .red{color:#ff6478}.terminal .green{color:#62e8a5}.terminal .yellow{color:#e9ca78}
-.file{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid #252b35;font-size:11px;color:#d4d8e0}.file:last-child{border:0}.file small{color:var(--muted)}
-footer{text-align:center;color:#707887;font-size:11px;margin-top:24px;line-height:1.7}
-@media(max-width:700px){main{margin-top:28px}.grid{grid-template-columns:1fr}.card{padding:18px}header{padding:0 18px}}
+:root{--bg:#080b12;--panel:#101722;--panel2:#0c121c;--line:#202d3d;--red:#fa3152;--text:#f4f7fb;--muted:#8996a8;--green:#5be0a0}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#44202d 0,transparent 45%),var(--bg);color:var(--text);font-family:Inter,system-ui,Arial,sans-serif;min-height:100vh}
+header{height:70px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 max(22px,calc((100% - 1120px)/2));background:#080b12e8;position:sticky;top:0;z-index:5;backdrop-filter:blur(14px)}
+.logo{font-size:20px;font-weight:950;letter-spacing:2px}.logo span{color:var(--red)}.headright{display:flex;align-items:center;gap:12px}.online{font-size:11px;color:var(--green);letter-spacing:1px}.online:before{content:"";display:inline-block;width:7px;height:7px;background:var(--green);border-radius:50%;margin-right:7px;box-shadow:0 0 10px #5be0a0}
+.wrap{max-width:1120px;margin:42px auto;padding:0 20px 50px}.hero{text-align:center;margin-bottom:30px}.tag{color:var(--red);font-size:11px;font-weight:800;letter-spacing:3px}h1{font-size:clamp(36px,7vw,64px);letter-spacing:-2px;margin:12px 0 6px;line-height:1.05}h1 span{color:var(--red)}.sub{color:var(--muted);font-size:14px}.firmware{display:inline-flex;align-items:center;gap:8px;margin-top:18px;padding:8px 13px;border:1px solid #50303b;border-radius:7px;background:#1a1118;color:#ffc1cb;font-size:12px;font-weight:800;letter-spacing:1px}
+.layout{display:grid;grid-template-columns:1.05fr .95fr;gap:18px}.card{background:linear-gradient(145deg,#121b28,#0c121b);border:1px solid var(--line);border-radius:15px;padding:23px;box-shadow:0 18px 55px #0005}.cardhead{display:flex;align-items:center;justify-content:space-between;margin-bottom:20px}.cardhead h2{margin:0;font-size:13px;letter-spacing:1.5px;text-transform:uppercase}.badge{font-size:10px;color:#ff9cac;border:1px solid #653040;background:#25121a;padding:6px 9px;border-radius:20px}
+.field{display:flex;align-items:center;justify-content:space-between;padding:13px 0;border-bottom:1px solid var(--line);font-size:13px}.field label{color:var(--muted)}select{background:#080e17;color:white;border:1px solid #2a394b;border-radius:7px;padding:9px 12px;font-size:12px}
+.statusbox{display:flex;align-items:center;justify-content:space-between;background:#0a111a;border:1px solid var(--line);border-radius:9px;padding:13px;margin:18px 0}.statusbox small{display:block;color:var(--muted);font-size:10px;margin-bottom:5px}.statusbox strong{font-size:13px;color:var(--green)}.statusicon{width:34px;height:34px;border-radius:9px;background:#10251d;color:var(--green);display:grid;place-items:center;font-size:17px}
+button{width:100%;border:0;border-radius:9px;padding:14px;font-size:12px;font-weight:900;letter-spacing:1.2px;cursor:pointer;color:white;background:linear-gradient(100deg,#df2445,#ff4964);box-shadow:0 8px 25px #fa315226}button:disabled{opacity:.55;cursor:wait}.reset{margin-top:10px;background:#151f2c;border:1px solid #2a394b;box-shadow:none;color:#d9e1eb}
+.progresshead{display:flex;justify-content:space-between;font-size:11px;margin-top:22px;color:var(--muted)}.progresshead b{color:white}.track{height:8px;border-radius:20px;background:#070c13;border:1px solid #263344;overflow:hidden;margin:10px 0}.fill{height:100%;width:0;background:linear-gradient(90deg,#e52748,#ff7185);transition:width .2s}.smallrow{display:flex;justify-content:space-between;color:#748195;font-size:10px}
+.steps{display:grid;gap:10px}.step{display:flex;align-items:center;gap:12px;padding:13px;background:#0b121c;border:1px solid #1d2a39;border-radius:10px}.num{width:30px;height:30px;border-radius:8px;display:grid;place-items:center;background:#24141b;color:#ff7185;font-weight:800;font-size:12px}.steptext{flex:1}.steptext b{font-size:12px;display:block}.steptext small{font-size:10px;color:var(--muted);display:block;margin-top:4px}.state{font-size:9px;color:#77869a;letter-spacing:.7px}.step.done{border-color:#24503d}.step.done .num{background:#123023;color:var(--green)}.step.done .state{color:var(--green)}
+.console{margin-top:17px;background:#05080d;border:1px solid #202d3d;border-radius:10px;padding:13px;height:158px;overflow:auto;font:11px/1.8 Consolas,monospace;color:#9ba9ba}.console .accent{color:#ff7185}.console .good{color:var(--green)}.console .warn{color:#e9c77b}
+.notice{margin-top:18px;padding:13px 15px;border:1px solid #554625;background:#1b180f;border-radius:9px;color:#e6d29c;font-size:11px;line-height:1.6}.notice b{color:#ffe4a2}
+footer{text-align:center;color:#69778a;font-size:10px;line-height:1.7;margin-top:25px}
+@media(max-width:760px){.wrap{margin:27px auto}.layout{grid-template-columns:1fr}.card{padding:18px}header{padding:0 17px}.headright .online{font-size:9px}}
 </style>
 </head>
 <body>
-<header><div class="brand">VYPER<span>HEN</span></div><div class="pill">WEB HOST // DEMO</div></header>
-<main>
-  <section class="hero">
-    <div class="eyebrow">PLAYSTATION 4 • EXPLOIT HOST INTERFACE</div>
-    <h1>VYPER <b>HEN</b> 14.04</h1>
-    <div class="sub">Payload loader interface · Firmware research build</div>
-    <div class="notice">VISUAL DEMO ONLY — NO REAL JAILBREAK OR FILE DOWNLOAD</div>
-  </section>
-  <div class="grid">
-    <section class="card">
-      <h2>System configuration</h2>
-      <div class="fwrow"><label for="firmware">Target firmware</label><select id="firmware"><option>14.04</option><option>14.02</option><option>14.00</option><option>13.02</option><option>12.50</option></select></div>
-      <div class="fwrow"><span>Host status</span><strong style="color:var(--green)">ONLINE</strong></div>
-      <div class="status"><span class="dot"></span> Demo environment ready</div>
-      <button class="btn" id="start">START DEMO</button>
-      <button class="btn secondary" id="reset">RESET DEMO</button>
-      <div style="margin-top:22px">
-        <div class="fwrow"><span id="task">Waiting for start command</span><strong id="percent">0%</strong></div>
-        <div class="progress-wrap"><div class="progress" id="bar"></div></div>
-        <div class="progress-meta"><span>DEMO TRANSFER</span><span id="size">0.0 / 48.0 MB</span></div>
-      </div>
-      <div class="terminal" id="terminal"><div class="yellow">VYPER HEN HOST v1.0</div><div>Type: browser-based demo interface</div><div>Firmware profile: 14.04</div><div class="green">[READY] Waiting for user input...</div></div>
-    </section>
-    <section class="card">
-      <h2>Exploit sequence</h2>
-      <div id="stages">
-        <div class="stage" data-stage="0"><div class="stage-icon">◎</div><div><div class="stage-name">Initialize host</div><div class="stage-detail">Preparing demo interface</div></div><div class="stage-state">WAITING</div></div>
-        <div class="stage" data-stage="1"><div class="stage-icon">⌁</div><div><div class="stage-name">WebKit stage</div><div class="stage-detail">Displaying browser-stage demo</div></div><div class="stage-state">WAITING</div></div>
-        <div class="stage" data-stage="2"><div class="stage-icon">▣</div><div><div class="stage-name">Kernel stage</div><div class="stage-detail">Demo progress only — no system access</div></div><div class="stage-state">WAITING</div></div>
-        <div class="stage" data-stage="3"><div class="stage-icon">⇩</div><div><div class="stage-name">GoldHEN package</div><div class="stage-detail">Demonstrating a package transfer</div></div><div class="stage-state">WAITING</div></div>
-        <div class="stage" data-stage="4"><div class="stage-icon">✓</div><div><div class="stage-name">Finish</div><div class="stage-detail">End of demo</div></div><div class="stage-state">WAITING</div></div>
-      </div>
-      <h2 style="margin-top:22px">Transfer queue</h2>
-      <div class="file"><span>webkit_stage.bin <small>· demo file</small></span><span>8.4 MB</span></div>
-      <div class="file"><span>kernel_stage.bin <small>· demo file</small></span><span>16.2 MB</span></div>
-      <div class="file"><span>goldhen_payload.bin <small>· demo file</small></span><span>23.4 MB</span></div>
-    </section>
-  </div>
-  <footer>VYPER HEN is an unofficial browser demo. It does not exploit, modify, jailbreak, or download anything to a PlayStation console.<br>All progress, file names, status messages, and completion screens are visual demonstrations within this webpage.</footer>
+<header><div class="logo">VYPER<span>HEN</span></div><div class="headright"><div class="online">HOST ONLINE</div></div></header>
+<main class="wrap">
+<section class="hero"><div class="tag">PLAYSTATION 4 · FIRMWARE HOST</div><h1>VYPER <span>HEN</span></h1><div class="sub">PS4 14.04 Host Interface</div><div class="firmware">◆ &nbsp; FIRMWARE 14.04</div></section>
+<div class="layout">
+<section class="card">
+<div class="cardhead"><h2>Host controls</h2><span class="badge">UNOFFICIAL</span></div>
+<div class="field"><label>Target firmware</label><select id="firmware"><option>14.04</option><option>14.02</option><option>14.00</option><option>13.02</option><option>12.50</option></select></div>
+<div class="field"><label>Host connection</label><strong style="color:var(--green)">Available</strong></div>
+<div class="statusbox"><div><small>SYSTEM STATUS</small><strong id="status">Ready</strong></div><div class="statusicon">✓</div></div>
+<button id="start">INITIALIZE HOST</button><button class="reset" id="reset">RESET</button>
+<div class="progresshead"><span id="task">Waiting for command</span><b id="pct">0%</b></div><div class="track"><div class="fill" id="bar"></div></div><div class="smallrow"><span>PROCESS STATUS</span><span id="amount">0 / 100</span></div>
+<div class="console" id="console"><div class="warn">VYPER HEN // PS4 14.04</div><div>Host interface loaded.</div><div class="good">[READY] Waiting for command...</div></div>
+</section>
+<section class="card">
+<div class="cardhead"><h2>Process overview</h2><span class="badge">14.04 PROFILE</span></div>
+<div class="steps" id="steps">
+<div class="step"><div class="num">01</div><div class="steptext"><b>Host initialization</b><small>Prepare host interface</small></div><span class="state">READY</span></div>
+<div class="step"><div class="num">02</div><div class="steptext"><b>WebKit stage</b><small>Browser compatibility stage</small></div><span class="state">WAITING</span></div>
+<div class="step"><div class="num">03</div><div class="steptext"><b>Kernel stage</b><small>System stage information</small></div><span class="state">WAITING</span></div>
+<div class="step"><div class="num">04</div><div class="steptext"><b>GoldHEN stage</b><small>Payload stage information</small></div><span class="state">WAITING</span></div>
+<div class="step"><div class="num">05</div><div class="steptext"><b>Completion</b><small>Process status summary</small></div><span class="state">WAITING</span></div>
+</div>
+<div class="notice"><b>Important:</b> This is an unofficial browser-based host interface. This webpage does not contain or execute a PS4 exploit, install GoldHEN, or modify your console.</div>
+</section>
+</div>
+<footer>VYPER HEN · Unofficial community project · Not affiliated with Sony Interactive Entertainment.</footer>
 </main>
 <script>
-const start=document.getElementById('start'),reset=document.getElementById('reset'),bar=document.getElementById('bar'),percent=document.getElementById('percent'),task=document.getElementById('task'),size=document.getElementById('size'),terminal=document.getElementById('terminal');
-let running=false,timer=null;
-const messages=[
- ['Initializing VYPER host environment...', 'Host interface initialized.'],
- ['Checking browser compatibility...', 'WebKit stage demo loaded.'],
- ['Preparing kernel stage demonstration...', 'Kernel stage demo complete.'],
- ['Downloading goldhen_payload.bin (demo)...', 'Demo payload transfer complete.'],
- ['Verifying demo package...', 'VYPER HEN demo finished.']
-];
-function log(msg,cls=''){const d=document.createElement('div');if(cls)d.className=cls;d.textContent='['+new Date().toLocaleTimeString()+'] '+msg;terminal.appendChild(d);terminal.scrollTop=terminal.scrollHeight;}
-function markStage(i){document.querySelectorAll('.stage').forEach((el,n)=>{el.classList.toggle('done',n<=i);el.querySelector('.stage-state').textContent=n<i?'COMPLETE':n===i?'RUNNING':'WAITING';});}
-function run(){if(running)return;running=true;start.disabled=true;document.getElementById('firmware').disabled=true;terminal.innerHTML='<div class="yellow">VYPER HEN HOST v1.0</div><div>DEMO MODE ENABLED</div>';let p=0,last=-1;log('Starting demo...','yellow');timer=setInterval(()=>{p=Math.min(100,p+1);bar.style.width=p+'%';percent.textContent=p+'%';size.textContent=(48*p/100).toFixed(1)+' / 48.0 MB';let idx=Math.min(4,Math.floor(p/20));if(idx!==last){last=idx;markStage(idx);task.textContent=messages[idx][0];log(messages[idx][0],'red');}if(p===100){clearInterval(timer);timer=null;markStage(4);document.querySelectorAll('.stage-state')[4].textContent='COMPLETE';task.textContent='Demo complete';log('All demo stages completed. No console changes were made.','green');log('This was a browser demo only.','yellow');start.disabled=false;start.textContent='RUN AGAIN';running=false;document.getElementById('firmware').disabled=false;}},85);}
-function clearAll(){if(timer)clearInterval(timer);timer=null;running=false;start.disabled=false;start.textContent='START DEMO';document.getElementById('firmware').disabled=false;bar.style.width='0%';percent.textContent='0%';size.textContent='0.0 / 48.0 MB';task.textContent='Waiting for start command';document.querySelectorAll('.stage').forEach(el=>{el.classList.remove('done');el.querySelector('.stage-state').textContent='WAITING';});terminal.innerHTML='<div class="yellow">VYPER HEN HOST v1.0</div><div>Type: browser-based demo interface</div><div>Firmware profile: '+document.getElementById('firmware').value+'</div><div class="green">[READY] Waiting for user input...</div>';}
-start.addEventListener('click',run);reset.addEventListener('click',clearAll);
-document.getElementById('firmware').addEventListener('change',e=>{clearAll();log('Selected firmware profile: '+e.target.value);});
+const $=id=>document.getElementById(id);let timer=null,running=false;
+const labels=['Initializing host interface...','Checking browser stage...','Loading kernel stage information...','Preparing GoldHEN stage information...','Process finished.'];
+function log(t,c=''){const d=document.createElement('div');if(c)d.className=c;d.textContent='['+new Date().toLocaleTimeString()+'] '+t;$('console').appendChild(d);$('console').scrollTop=$('console').scrollHeight}
+function reset(){if(timer)clearInterval(timer);timer=null;running=false;$('start').disabled=false;$('start').textContent='INITIALIZE HOST';$('firmware').disabled=false;$('bar').style.width='0%';$('pct').textContent='0%';$('amount').textContent='0 / 100';$('task').textContent='Waiting for command';$('status').textContent='Ready';document.querySelectorAll('.step').forEach((s,i)=>{s.classList.remove('done');s.querySelector('.state').textContent=i===0?'READY':'WAITING'});$('console').innerHTML='<div class="warn">VYPER HEN // PS4 '+$('firmware').value+'</div><div>Host interface loaded.</div><div class="good">[READY] Waiting for command...</div>'}
+function start(){if(running)return;running=true;$('start').disabled=true;$('firmware').disabled=true;$('status').textContent='Processing';$('console').innerHTML='<div class="warn">VYPER HEN // PS4 '+$('firmware').value+'</div>';log('Host initialization requested.','accent');let p=0,last=-1;timer=setInterval(()=>{p=Math.min(100,p+1);$('bar').style.width=p+'%';$('pct').textContent=p+'%';$('amount').textContent=p+' / 100';const n=Math.min(4,Math.floor(p/20));if(n!==last){last=n;$('task').textContent=labels[n];document.querySelectorAll('.step').forEach((s,i)=>{s.classList.toggle('done',i<=n);s.querySelector('.state').textContent=i<n?'COMPLETE':i===n?'ACTIVE':'WAITING'});log(labels[n],n===4?'good':'accent')}if(p===100){clearInterval(timer);timer=null;running=false;$('status').textContent='Finished';$('start').disabled=false;$('start').textContent='RUN AGAIN';$('firmware').disabled=false;log('Host interface process completed. No changes were made to the console.','warn')}},65)}
+$('start').addEventListener('click',start);$('reset').addEventListener('click',reset);$('firmware').addEventListener('change',reset);
 </script>
-</body>
-</html>
+</body></html>
