@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VYPER HEN 14.04 — Simulation</title>
+<style>
+:root{--red:#ff3048;--bg:#08090d;--panel:#11141b;--muted:#9299a8;--line:#262b36;--green:#54e39a}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 50% -20%,#3b101b 0,transparent 48%),var(--bg);color:#f4f5f8;font-family:Inter,Arial,sans-serif;min-height:100vh}
+header{height:68px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 max(5%,calc((100% - 1100px)/2));background:#090a0fdd;position:sticky;top:0;backdrop-filter:blur(12px);z-index:2}
+.brand{font-weight:900;letter-spacing:2px;font-size:20px}.brand span{color:var(--red)}
+.pill{font-size:11px;color:#ff9aa6;border:1px solid #6c2632;background:#2a1118;padding:7px 10px;border-radius:30px;letter-spacing:1px}
+main{max-width:980px;margin:42px auto;padding:0 18px 50px}
+.hero{text-align:center;margin-bottom:28px}
+.eyebrow{color:var(--red);font-size:11px;letter-spacing:3px;font-weight:800}
+h1{font-size:clamp(32px,6vw,54px);margin:12px 0 8px;letter-spacing:-1.5px}
+h1 b{color:var(--red)}
+.sub{color:var(--muted);font-size:14px;line-height:1.6}
+.notice{display:inline-block;margin-top:14px;padding:7px 11px;border:1px solid #765d24;background:#211b0e;color:#f3d58b;border-radius:7px;font-size:11px;font-weight:700;letter-spacing:.8px}
+.grid{display:grid;grid-template-columns:1.1fr .9fr;gap:16px}
+.card{background:linear-gradient(145deg,#151923,#0e1118);border:1px solid var(--line);border-radius:15px;padding:22px;box-shadow:0 18px 50px #0005}
+.card h2{font-size:14px;margin:0 0 18px;letter-spacing:1px;text-transform:uppercase}
+.fwrow{display:flex;align-items:center;justify-content:space-between;margin-bottom:9px;color:var(--muted);font-size:12px}
+select{background:#090c12;color:#fff;border:1px solid #343b49;padding:10px 12px;border-radius:8px;font-size:13px}
+.status{display:flex;align-items:center;gap:9px;color:var(--green);font-size:12px;margin:17px 0}
+.dot{width:7px;height:7px;background:var(--green);border-radius:50%;box-shadow:0 0 10px var(--green)}
+.btn{width:100%;border:0;border-radius:9px;padding:14px 16px;font-weight:900;letter-spacing:1px;cursor:pointer;background:linear-gradient(90deg,#e51f3c,#ff465a);color:white;box-shadow:0 8px 25px #f3294430}
+.btn:disabled{opacity:.55;cursor:not-allowed}
+.secondary{background:#1b202b;border:1px solid #343b49;box-shadow:none;margin-top:10px}
+.progress-wrap{height:9px;background:#080a0f;border:1px solid #292f3a;border-radius:20px;overflow:hidden;margin:13px 0 8px}
+.progress{height:100%;width:0;background:linear-gradient(90deg,#df1f3d,#ff6878);transition:width .25s;border-radius:20px}
+.progress-meta{display:flex;justify-content:space-between;color:var(--muted);font-size:11px}
+.stage{display:flex;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid #242a34}
+.stage:last-child{border:0}
+.stage-icon{width:31px;height:31px;border-radius:8px;background:#21151b;color:#ff6578;display:grid;place-items:center;font-size:14px}
+.stage-name{font-size:12px;font-weight:700}.stage-detail{font-size:10px;color:var(--muted);margin-top:4px}
+.stage-state{margin-left:auto;font-size:10px;color:#737b89}
+.stage.done .stage-icon{background:#10251c;color:var(--green)}.stage.done .stage-state{color:var(--green)}
+.terminal{margin-top:16px;background:#05070a;border:1px solid #252b35;border-radius:12px;padding:14px;height:180px;overflow:auto;font:11px/1.7 Consolas,monospace;color:#9da8b7}
+.terminal .red{color:#ff6478}.terminal .green{color:#62e8a5}.terminal .yellow{color:#e9ca78}
+.file{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px solid #252b35;font-size:11px;color:#d4d8e0}.file:last-child{border:0}.file small{color:var(--muted)}
+footer{text-align:center;color:#707887;font-size:11px;margin-top:24px;line-height:1.7}
+@media(max-width:700px){main{margin-top:28px}.grid{grid-template-columns:1fr}.card{padding:18px}header{padding:0 18px}}
+</style>
+</head>
+<body>
+<header><div class="brand">VYPER<span>HEN</span></div><div class="pill">WEB HOST // DEMO</div></header>
+<main>
+  <section class="hero">
+    <div class="eyebrow">PLAYSTATION 4 • EXPLOIT HOST INTERFACE</div>
+    <h1>VYPER <b>HEN</b> 14.04</h1>
+    <div class="sub">Payload loader interface · Firmware research build</div>
+    <div class="notice">SIMULATION ONLY — NO REAL JAILBREAK OR FILE DOWNLOAD</div>
+  </section>
+  <div class="grid">
+    <section class="card">
+      <h2>System configuration</h2>
+      <div class="fwrow"><label for="firmware">Target firmware</label><select id="firmware"><option>14.04</option><option>14.02</option><option>14.00</option><option>13.02</option><option>12.50</option></select></div>
+      <div class="fwrow"><span>Host status</span><strong style="color:var(--green)">ONLINE</strong></div>
+      <div class="status"><span class="dot"></span> Simulation environment ready</div>
+      <button class="btn" id="start">START FAKE EXPLOIT</button>
+      <button class="btn secondary" id="reset">RESET SIMULATION</button>
+      <div style="margin-top:22px">
+        <div class="fwrow"><span id="task">Waiting for start command</span><strong id="percent">0%</strong></div>
+        <div class="progress-wrap"><div class="progress" id="bar"></div></div>
+        <div class="progress-meta"><span>SIMULATED DOWNLOAD</span><span id="size">0.0 / 48.0 MB</span></div>
+      </div>
+      <div class="terminal" id="terminal"><div class="yellow">VYPER HEN HOST v1.0</div><div>Type: browser-based visual simulation</div><div>Firmware profile: 14.04</div><div class="green">[READY] Waiting for user input...</div></div>
+    </section>
+    <section class="card">
+      <h2>Exploit sequence</h2>
+      <div id="stages">
+        <div class="stage" data-stage="0"><div class="stage-icon">◎</div><div><div class="stage-name">Initialize host</div><div class="stage-detail">Preparing demo environment</div></div><div class="stage-state">WAITING</div></div>
+        <div class="stage" data-stage="1"><div class="stage-icon">⌁</div><div><div class="stage-name">WebKit stage</div><div class="stage-detail">Displaying simulated browser exploit</div></div><div class="stage-state">WAITING</div></div>
+        <div class="stage" data-stage="2"><div class="stage-icon">▣</div><div><div class="stage-name">Kernel stage</div><div class="stage-detail">Demo progress only — no system access</div></div><div class="stage-state">WAITING</div></div>
+        <div class="stage" data-stage="3"><div class="stage-icon">⇩</div><div><div class="stage-name">GoldHEN package</div><div class="stage-detail">Simulating a package transfer</div></div><div class="stage-state">WAITING</div></div>
+        <div class="stage" data-stage="4"><div class="stage-icon">✓</div><div><div class="stage-name">Finish</div><div class="stage-detail">End of visual demonstration</div></div><div class="stage-state">WAITING</div></div>
+      </div>
+      <h2 style="margin-top:22px">Transfer queue</h2>
+      <div class="file"><span>webkit_stage.bin <small>· demo file</small></span><span>8.4 MB</span></div>
+      <div class="file"><span>kernel_stage.bin <small>· demo file</small></span><span>16.2 MB</span></div>
+      <div class="file"><span>goldhen_payload.bin <small>· demo file</small></span><span>23.4 MB</span></div>
+    </section>
+  </div>
+  <footer>VYPER HEN is an unofficial visual demo. It does not exploit, modify, jailbreak, or download anything to a PlayStation console.<br>All progress, file names, status messages, and success screens are simulated locally in this webpage.</footer>
+</main>
+<script>
+const start=document.getElementById('start'),reset=document.getElementById('reset'),bar=document.getElementById('bar'),percent=document.getElementById('percent'),task=document.getElementById('task'),size=document.getElementById('size'),terminal=document.getElementById('terminal');
+let running=false,timer=null;
+const messages=[
+ ['Initializing VYPER host environment...', 'Host interface initialized.'],
+ ['Checking browser compatibility...', 'WebKit stage simulation loaded.'],
+ ['Preparing kernel stage demonstration...', 'Kernel stage simulation complete.'],
+ ['Downloading goldhen_payload.bin (simulated)...', 'Demo payload transfer complete.'],
+ ['Verifying demo package...', 'VYPER HEN simulation finished.']
+];
+function log(msg,cls=''){const d=document.createElement('div');if(cls)d.className=cls;d.textContent='['+new Date().toLocaleTimeString()+'] '+msg;terminal.appendChild(d);terminal.scrollTop=terminal.scrollHeight;}
+function markStage(i){document.querySelectorAll('.stage').forEach((el,n)=>{el.classList.toggle('done',n<=i);el.querySelector('.stage-state').textContent=n<i?'COMPLETE':n===i?'RUNNING':'WAITING';});}
+function run(){if(running)return;running=true;start.disabled=true;document.getElementById('firmware').disabled=true;terminal.innerHTML='<div class="yellow">VYPER HEN HOST v1.0</div><div>SIMULATION MODE ENABLED</div>';let p=0,last=-1;log('Starting visual simulation...','yellow');timer=setInterval(()=>{p=Math.min(100,p+1);bar.style.width=p+'%';percent.textContent=p+'%';size.textContent=(48*p/100).toFixed(1)+' / 48.0 MB';let idx=Math.min(4,Math.floor(p/20));if(idx!==last){last=idx;markStage(idx);task.textContent=messages[idx][0];log(messages[idx][0],'red');}if(p===100){clearInterval(timer);timer=null;markStage(4);document.querySelectorAll('.stage-state')[4].textContent='COMPLETE';task.textContent='Simulation complete';log('All demo stages completed. No console changes were made.','green');log('This was a visual simulation only.','yellow');start.disabled=false;start.textContent='RUN AGAIN';running=false;document.getElementById('firmware').disabled=false;}},85);}
+function clearAll(){if(timer)clearInterval(timer);timer=null;running=false;start.disabled=false;start.textContent='START FAKE EXPLOIT';document.getElementById('firmware').disabled=false;bar.style.width='0%';percent.textContent='0%';size.textContent='0.0 / 48.0 MB';task.textContent='Waiting for start command';document.querySelectorAll('.stage').forEach(el=>{el.classList.remove('done');el.querySelector('.stage-state').textContent='WAITING';});terminal.innerHTML='<div class="yellow">VYPER HEN HOST v1.0</div><div>Type: browser-based visual simulation</div><div>Firmware profile: '+document.getElementById('firmware').value+'</div><div class="green">[READY] Waiting for user input...</div>';}
+start.addEventListener('click',run);reset.addEventListener('click',clearAll);
+document.getElementById('firmware').addEventListener('change',e=>{clearAll();log('Selected firmware profile: '+e.target.value);});
+</script>
+</body>
+</html>
